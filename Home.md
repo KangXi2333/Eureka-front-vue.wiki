@@ -7,6 +7,4 @@ In SPESC, a contract consists of the parties, contract properties, terms and dat
 # External link
 
 [SPESC: A Specification Language for Smart Contracts](https://ieeexplore.ieee.org/document/8377649)
-
-[SPESC:面向法律的智能合约设计与实践]
-(https://www.cnki.com.cn/Article/CJFDTotal-AQJS202009006.htm)
+[SPESC:面向法律的智能合约设计与实践](https://www.cnki.com.cn/Article/CJFDTotal-AQJS202009006.htm)
