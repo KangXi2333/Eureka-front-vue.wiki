@@ -28,7 +28,7 @@ A prominent and promising use for blockchains is to enable smart contracts. Tech
 
 A smart contract is encoded using smart contract programming languages, such as the script language of Bitcoin and Solidity of Ethereum. For instance, Fig. 1 shows a code snippet of a smart contract that is written in Solidity. The code snippet demonstrates a function that is callable by a buyer to pay a seller a certain amount of cryptocurrencies.
 
-![Figure 1. An example Solidity program](https://bitbucket.org/repo/AgRnxgK/images/441014582-Figure%201.%20An%20example%20Solidity%20program.PNG)
+![Figure 1. An example Solidity program](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/1.png)
 
 Figure 1. An example Solidity program
 
@@ -46,7 +46,7 @@ A smart contract is a program that owns not only IT attributes but also financia
 
 The rest of this section will use a simple Purchase contract to illustrate SPESC. This simple contract must be signed by a buyer and a seller. When the contract is signed, the price of the product must be specified. The buyer must pay within three days after the contract is signed, unless the buyer cancels the contract. The payment is frozen rather than transferred to the seller directly. The buyer can cancel this contract before payment. The seller must post the product within five days after the payment. The buyer must acknowledge the receipt of the product within ten days after the product was posted. While the receipt of the product is acknowledged, the payment will be transferred to the seller. If the buyer did not acknowledge the receipt of the product in time, then the seller can also collect the payment.
 
-![Figure 2. Metamodel of general structure](https://bitbucket.org/repo/AgRnxgK/images/2925457290-Figure%202.%20Metamodel%20of%20general%20structure.PNG)
+![Figure 2. Metamodel of general structure](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/2.png)
 
 Figure 2. Metamodel of general structure
 
@@ -82,7 +82,7 @@ contract Purchase {
 
 Parties and terms are essential components of a realworld contract. The SPESC metamodel that concerns parties and terms is presented in Fig. 3 
 
-![Figure 3. Metamodel of parties and terms](https://bitbucket.org/repo/AgRnxgK/images/679057156-Figure%203.%20Metamodel%20of%20parties%20and%20terms.PNG)
+![Figure 3. Metamodel of parties and terms](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/3.png)
 
 Figure 3. Metamodel of parties and terms
 
@@ -92,7 +92,7 @@ By default, a Party is a user of a smart contract system. SPESC also supports mu
 
 Fig. 4 shows three party declarations. The first two examples show how the parties Buyer and Seller are defined in the concrete syntax of SPESC. In the examples, Buyer can perform three Actions, namely, pay (i.e., pay the order), cancel (i.e., cancel the contract) and receive (i.e., acknowledge receipt of the goods), and Seller can perform two Actions, namely, post (i.e., post the goods) and collect (i.e., collect the money). The third example demonstrates a group party Voters, which at runtime can be played by multiple users.
 
-![Figure 4. Party examples](https://bitbucket.org/repo/AgRnxgK/images/3056947697-Figure%204.%20Party%20examples.PNG)
+![Figure 4. Party examples](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/4.png)
 
 Figure 4. Party examples
 
@@ -111,11 +111,11 @@ term name : party (mustjmay) action
 
 A Term owns a preCondition, which specifies the condition under which the term must/may be fulfilled, and a postCondition, which specifies the condition that must hold after the term is fulfilled. The following examples show three terms (i.e., No1 to No3). Term No1 is an Obligation term. It specifies that the Party Buyer must perform the Action pay within three days after the contract starts and that Buyer must deposit an amount of cryptocurrencies as specified by price of the contract property info. Term No2 is a Right term. It specifies that the Party Buyer may perform the Action cancel (only) before he pays. Term No3 is also an Obligation term. It states that the Seller must perform the Action post within three days after the Buyer pays.
 
-![Figure 5. Term examples](https://bitbucket.org/repo/AgRnxgK/images/14018207-Figure%205.%20Term%20examples.PNG)
+![Figure 5. Term examples](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/5.png)
 
 Figure 5. Term examples
 
-![Figure 6. Metamodel of expressions and transactions.PNG](https://bitbucket.org/repo/AgRnxgK/images/2627910270-Figure%206.%20Metamodel%20of%20expressions%20and%20transactions.PNG)
+![Figure 6. Metamodel of expressions and transactions.PNG](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/6.png)
 
 Figure 6. Metamodel of expressions and transactions (excerpt)
 
@@ -130,7 +130,7 @@ SPESC supports various expressions to specify term conditions, such as time pred
 
 In a real-world contract, the obligations and rights of parties are usually defined under certain temporal conditions. For example, a buyer must pay within three days after the contract is signed. We assume that the temporal condition is essential for a smart contract specification. SPESC supports TimePredicate to define temporal conditions. The definition of TimePredicate is presented in Fig. 7.
 
-![Figure 7. Metamodel of time predicates](https://bitbucket.org/repo/AgRnxgK/images/1236532453-Figure%207.%20Metamodel%20of%20time%20predicates.PNG)
+![Figure 7. Metamodel of time predicates](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/7.png)
 
 Figure 7. Metamodel of time predicates
 
