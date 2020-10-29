@@ -30,8 +30,6 @@ A smart contract is encoded using smart contract programming languages, such as 
 
 ![Figure 1. An example Solidity program](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/1.png)
 
-Figure 1. An example Solidity program
-
 ## The Reason We Propose SPESC
 
 Although a smart contract is usually viewed as an online program from the perspective of information technology, it is actually an interdisciplinary concept that also concerns (but is not limited to) business/finance and contract law. From the point of view of business and finance, a smart contract specifies how transactions and payments are executed among different accounts. From the point of view of contract law, a contract is an agreement between parties consisting of mutual commitments; and, a smart contract is a contract in which the commitment fulfillment is performed automatically.
@@ -47,8 +45,6 @@ A smart contract is a program that owns not only IT attributes but also financia
 The rest of this section will use a simple Purchase contract to illustrate SPESC. This simple contract must be signed by a buyer and a seller. When the contract is signed, the price of the product must be specified. The buyer must pay within three days after the contract is signed, unless the buyer cancels the contract. The payment is frozen rather than transferred to the seller directly. The buyer can cancel this contract before payment. The seller must post the product within five days after the payment. The buyer must acknowledge the receipt of the product within ten days after the product was posted. While the receipt of the product is acknowledged, the payment will be transferred to the seller. If the buyer did not acknowledge the receipt of the product in time, then the seller can also collect the payment.
 
 ![Figure 2. Metamodel of general structure](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/2.png)
-
-Figure 2. Metamodel of general structure
 
 ## General Structure
 
@@ -84,8 +80,6 @@ Parties and terms are essential components of a realworld contract. The SPESC me
 
 ![Figure 3. Metamodel of parties and terms](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/3.png)
 
-Figure 3. Metamodel of parties and terms
-
 In SPESC, a Party is specified by a name that is used as an identifier in the rest of the contract, some party properties (i.e., the information that must be recorded on the blockchains) and a set of Actions. Each Action represents a certain act a party may or must perform. An Action is declared (and will be implemented) as a function in a smart contract program. In a real-world contract, a party can generally do anything that is not prohibited; however, in SPESC, we assume that a party can only perform an action/function that is declared.
 
 By default, a Party is a user of a smart contract system. SPESC also supports multiple users playing the same role by assigning the attribute group of Party true.
@@ -93,8 +87,6 @@ By default, a Party is a user of a smart contract system. SPESC also supports mu
 Fig. 4 shows three party declarations. The first two examples show how the parties Buyer and Seller are defined in the concrete syntax of SPESC. In the examples, Buyer can perform three Actions, namely, pay (i.e., pay the order), cancel (i.e., cancel the contract) and receive (i.e., acknowledge receipt of the goods), and Seller can perform two Actions, namely, post (i.e., post the goods) and collect (i.e., collect the money). The third example demonstrates a group party Voters, which at runtime can be played by multiple users.
 
 ![Figure 4. Party examples](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/4.png)
-
-Figure 4. Party examples
 
 After declaring an Action for a Party, we must specify when the Action must or may be performed by this Party by using contract Terms. In Fig. 3, a Term refers to a Party and an Action of this Party and is associated with pre/postconditions (specified by Expressions). Term has two subclasses, namely, Obligation and Right. An Obligation term defines that the referred Party must conduct the Action under a certain precondition. A Right term defines that the Party may conduct the Action under a specified precondition. When the term condition does not hold at runtime, we assume that the Party cannot conduct the Action.
 
@@ -113,11 +105,7 @@ A Term owns a preCondition, which specifies the condition under which the term m
 
 ![Figure 5. Term examples](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/5.png)
 
-Figure 5. Term examples
-
 ![Figure 6. Metamodel of expressions and transactions.PNG](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/6.png)
-
-Figure 6. Metamodel of expressions and transactions (excerpt)
 
 ## Expressions
 
@@ -131,8 +119,6 @@ SPESC supports various expressions to specify term conditions, such as time pred
 In a real-world contract, the obligations and rights of parties are usually defined under certain temporal conditions. For example, a buyer must pay within three days after the contract is signed. We assume that the temporal condition is essential for a smart contract specification. SPESC supports TimePredicate to define temporal conditions. The definition of TimePredicate is presented in Fig. 7.
 
 ![Figure 7. Metamodel of time predicates](https://raw.githubusercontent.com/KangXi2333/Eureka-front-vue/images/images/7.png)
-
-Figure 7. Metamodel of time predicates
 
 TimePredicate checks the relation between the current date/time and the base time point. If the comparator of a TimePredicate is before, then this TimePredicate checks whether the current time is earlier than the specified base time point (defined as a TimeExpression); otherwise, this TimePredicate checks whether the current time is later than the base time point. Its concrete syntax is defined as follows.
 
