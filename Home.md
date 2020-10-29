@@ -4,7 +4,7 @@
 
   * [Examples](https://github.com/KangXi2333/Eureka-front-vue/wiki/Examples)
 
-  * [Case Study](https://github.com/KangXi2333/Eureka-front-vue/wiki/CaseStudy)
+  * [Case Study](https://github.com/KangXi2333/Eureka-front-vue/wiki/Case-Study)
 
 #Introduction
 
